@@ -29,6 +29,7 @@ HTML file can also import package files:
 <script src="/@codemirror/mode/javascript.js"></script>
 ...
 ```
+The mechanism behind the package path is implemented in the CokeCodes **Service-Worker**.
 
 ### Install Location
 node.js has a complex install location system for package. In CokeCodes, to simple and speed up the package search process, we use static install location.
