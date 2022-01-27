@@ -50,8 +50,12 @@ text=JAXDisk.readFileSync("/MyApp/disk.json");//Sync read file contents
 ...
 ```
 
-### Http access
+### Http Access
 When setup CokeCodes, a **Service-Worker** is installed. With this service-worker, browser can access files in CokeCodes file system via http. To convert a file path to url is very easy: add domain origin and a "/" to the head of your file full-file-system-path string.
 **Example**
 Say you have a file, it's full-file-system-path is "/MyApp/index.html", you were currently working on domain "www.cokecodes.com", so the full URL of the file will be: "http://www.cokecodes.com//MyApp/index.html".
 This mechanism makes the whole file system works like static http file server. So you can check your work result immediately after save editing code.
+
+## Issues
+- Modify dir contents (add new file, delete file, rename entry...) from different tab/window at same time may cause problem. The disk "**write lock**" is currently working only in single Javascript instance. Should consider move the write operation into **Service-Worker** to avoid synchronously operation conflicts.
+- Disk sync access need a **Share with iFrame** feature to speed up execute command in iframes.
