@@ -3,3 +3,5 @@ CokeCodes makes your browser runs like a modern OS. The modern browsers indeed a
 - A **Package System** to extend system features
 - **Task**(process) **execution**  mechanism
 - **Process communication** mechanism
+
+*Note: this page is under coding.*
