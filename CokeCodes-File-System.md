@@ -5,6 +5,7 @@ To work like a OS, browser definitely need a file-system(FS).
 - Access to dir/ file contents: new-dir, read dir/file, write file, delete item...
 - Cross tab/ window access
 ### Features better have
+- Http access
 - Watch changes
 - Version information: base, changes, conflicts
 
@@ -49,4 +50,8 @@ text=JAXDisk.readFileSync("/MyApp/disk.json");//Sync read file contents
 ...
 ```
 
-
+### Http access
+When setup CokeCodes, a **Service-Worker** is installed. With this service-worker, browser can access files in CokeCodes file system via http. To convert a file path to url is very easy: add domain origin and a "/" to the head of your file full-file-system-path string.
+**Example**
+Say you have a file, it's full-file-system-path is "/MyApp/index.html", you were currently working on domain "www.cokecodes.com", so the full URL of the file will be: "http://www.cokecodes.com//MyApp/index.html".
+This mechanism makes the whole file system works like static http file server. So you can check your work result immediately after save editing code.
