@@ -1,4 +1,34 @@
 One of the charming thing of **node.js** is the **package system**. To extend system capabilities, CokeCodes also have a package system but there is some differences between CokeCodes and node.js package system:
+### Package Management
+CokeCodes has a package management command-line tool: **pkg**. In **terminal**, use **pkg** tool to install/uninstall, import/unimport, update and publish packages. In terminal type `help pkg` to see detailed information.  
+**Some Examples**
+```
+#install the "rollup" package:
+$> pkg install rollup
+
+#import the "nodeshim" package:
+$> pkg import nodeshim
+
+#update the "rollup" package:
+$> pkg update rollup
+```
+### Package Import Path
+In browser, import module path string must starts with "./", "../" or "/". So we can't use package import like:
+```javascript
+import path from "path";//ERROR: module path must starts with "./", "../" or "/"
+```
+In CokeCodes, to import a package, you should use path: "/@[PKGName]":
+```javascript
+import CodeMirror from "/@codemirror";//import "codemirror" package's main entry.
+import cokeNT from "/@disk/utils.js";//import the "utils.js" in "disk" package.
+```
+HTML file can also import package files:
+```html
+...
+<script src="/@codemirror/mode/javascript.js"></script>
+...
+```
+
 ### Install Location
 node.js has a complex install location system for package. In CokeCodes, to simple and speed up the package search process, we use static install location.
 CokeCodes packages have two install location option: **as a disk** or **in system lib**:
