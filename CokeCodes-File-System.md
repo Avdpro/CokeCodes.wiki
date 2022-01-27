@@ -23,6 +23,20 @@ CokeCodes utilizes **IndexedDB API** to store the file system contents. To reduc
 - `JAXDisk.writeFile=async function(path:string, data:[string|stream|File|buffer],?encode:string)`: write a file
 - `JAXDisk.getEntry=async function(path:string)`: get a entry info (dir or file, size, modify time, versionIdx...)
 - `JAXDisk.getEntries=async function(path:string)`: get sub item entries of the path referred dir.
+**Example:**
+```javascript
+//Add a greeting text to MayApp's disk.json:
+import {JAXDisk} from "/jaxweb/lib/JAXDisk.js";
 
+let entry=await JAXDisk.getEntry("/MyApp/disk.json");
+if(!entry||entry.dir){
+    //File not exists or the path is a dir
+    return;
+}
+let diskJSON=await JAXDisk.readFile("/MyApp/disk.json","utf8");
+diskJSON=JSON.parse(diskJSON);
+diskJSON["greeting"]="Hello JAXDisk!";
+await JAXDisk.saveFile("/MyApp/disk.json",JSON.stringify(diskJSON, null, "\t"));
+```
  
 
