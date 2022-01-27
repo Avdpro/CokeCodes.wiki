@@ -23,7 +23,9 @@ CokeCodes utilizes **IndexedDB API** to store the file system contents. To reduc
 - `JAXDisk.writeFile=async function(path:string, data:[string|stream|File|buffer],?encode:string)`: write a file
 - `JAXDisk.getEntry=async function(path:string)`: get a entry info (dir or file, size, modify time, versionIdx...)
 - `JAXDisk.getEntries=async function(path:string)`: get sub item entries of the path referred dir.
+
 **Example:**
+
 ```javascript
 //Add a greeting text to MayApp's disk.json:
 import {JAXDisk} from "/jaxweb/lib/JAXDisk.js";
@@ -38,5 +40,13 @@ diskJSON=JSON.parse(diskJSON);
 diskJSON["greeting"]="Hello JAXDisk!";
 await JAXDisk.saveFile("/MyApp/disk.json",JSON.stringify(diskJSON, null, "\t"));
 ```
- 
+### Sync API
+As mentioned, Sync is not recommended but sometimes they are need, especially when execute **node.js** ported codes or using **Clang** to compile files. All async APIs have sync version, but to do sync-access, you need to declare you want to perform sync operations on certain disk:
+```javascript
+...
+await JAXDisk.syncDisk("MyApp");//init sync access for MyApp disk
+text=JAXDisk.readFileSync("/MyApp/disk.json");//Sync read file contents
+...
+```
+
 
