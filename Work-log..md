@@ -2,4 +2,5 @@
 ### 2022-01-31 Http mockup for node.js works
 ### 2022-02-21 Fastify works!
 To test our node.js http, ported **Fastify** into CokeCodes. Met some problems when converting CJS to ES. Will setup a Fastify project template later
-### 2022-02-02 Refined desktop, made it looks better, will look at HRM on React tomorrow.
+### 2022-02-02 Refined desktop.
+Too many network and back-end coding for last serval days. Take a break today. Redesigned the Desktop's header, and feature blocks, made the desktop looks better. Tomorrow will look at HRM on React tomorrow.
