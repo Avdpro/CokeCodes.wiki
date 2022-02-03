@@ -1,0 +1,5 @@
+### 2022-01-30 Route in server worker and JAXDisk
+### 2022-01-31 Http mockup for node.js works
+### 2022-02-21 Fastify works!
+To test our node.js http, ported **Fastify** into CokeCodes. Met some problems when converting CJS to ES. Will setup a Fastify project template later
+### 2022-02-02 Refined desktop, made it looks better, will look at HRM on React tomorrow.
