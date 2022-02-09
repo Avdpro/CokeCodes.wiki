@@ -6,3 +6,5 @@ To test our node.js http, ported **Fastify** into CokeCodes. Met some problems w
 Too many network and back-end coding for last serval days. Took a break today. Redesigned the Desktop's header, and feature blocks, made the desktop looks better. Tomorrow will look at HRM on React that should be fun!
 ### 2022-02-06 HMR works.
 It took more days than I thought, but really worth it. Learned a lot, made HMR and the cokemake tool. Will start work on CokeCodes public demo now.
+### 2022-02-08 Install speed improved
+Re-wrote the zip extract function for install package, it got 3X faster in Chrome. Also addressed a lag problem in Safari. FireFox still the fastest browser to install and run.
