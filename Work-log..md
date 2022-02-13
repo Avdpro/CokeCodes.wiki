@@ -8,3 +8,7 @@ Too many network and back-end coding for last serval days. Took a break today. R
 It took more days than I thought, but really worth it. Learned a lot, made HMR and the cokemake tool. Will start work on CokeCodes public demo now.
 ### 2022-02-08 Install speed improved
 Re-wrote the zip extract function for install package, it got 3X faster in Chrome. Also addressed a lag problem in Safari. FireFox still the fastest browser to install and run.
+### 2022-02-11 Clang init works
+Clang is working, but very rough, will make the **Clang-Service-App**
+### 2022-02-12 MarkBook coding
+MarkBook is the app that will show docs and news for CokeCodes, nearly done today.
