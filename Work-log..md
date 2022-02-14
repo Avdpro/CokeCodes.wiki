@@ -12,3 +12,5 @@ Re-wrote the zip extract function for install package, it got 3X faster in Chrom
 Clang is working, but very rough, will make the **Clang-Service-App**
 ### 2022-02-12 MarkBook coding
 MarkBook is the app that will show docs and news for CokeCodes, nearly done today.
+### 2022-02-14 Mobile UI
+Working on major app's mobile-version UI.
