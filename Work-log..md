@@ -14,3 +14,5 @@ Clang is working, but very rough, will make the **Clang-Service-App**
 MarkBook is the app that will show docs and news for CokeCodes, nearly done today.
 ### 2022-02-14 Mobile UI
 Working on major app's mobile-version UI.
+### 2022-02-15 Clang
+Continue Clang working, **Clang-Service-App** now works and compiles.
